@@ -2,6 +2,7 @@ import tkinter as tk
 from tkinter import ttk,messagebox
 from models import Bill
 from storage import add_bills,load_bills
+from visual import plot_category_pie
 
 class BillBookApp:
 
@@ -38,6 +39,7 @@ class BillBookApp:
         self.description_entry.grid(column = 1,row = 3)
 
         ttk.Button(self.tab_add,text = "保存",command = self.save_bill).grid(column = 1,row = 4)
+        ttk.Button(self.tab_add,text = "可视化",command = plot_category_pie).grid(column = 1,row = 5)
 
     def setup_view_tab(self):
         self.tree = ttk.Treeview(self.tab_view,columns = ('日期','类别','金额','描述'),show = 'headings')

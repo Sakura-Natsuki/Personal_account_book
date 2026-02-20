@@ -9,5 +9,5 @@ def plot_category_pie():
         category_sum[cat] = category_sum.get(cat, 0) + b.amount
     plt.figure(figsize=(6,6))
     plt.pie(category_sum.values(), labels=category_sum.keys(), autopct='%1.1f%%')
-    plt.title("各类别收支分布")
+    plt.title("bill_book")
     plt.show()
