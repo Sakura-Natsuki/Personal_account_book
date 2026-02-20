@@ -1,0 +1,20 @@
+[
+  {
+    "date": "20",
+    "category": "1",
+    "amount": 1.0,
+    "description": "1"
+  },
+  {
+    "date": "2026-06-29",
+    "category": "收入",
+    "amount": 200.33,
+    "description": "无"
+  },
+  {
+    "date": "2026-10-11",
+    "category": "输出",
+    "amount": 200.0,
+    "description": "无"
+  }
+]
